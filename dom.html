@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>My Zoo</title>
+
+<style>
+
+body {
+
+font-family: Arial, sans-serif;
+
+background: aliceblue;
+
+text-align: center;
+
+padding: 30px;
+
+}
+
+h1 {
+
+color: #ff5a43;
+
+}
+
+#zoo {
+
+border: 2px solid #ff5a43;
+
+width: 300px;
+
+margin: 16px auto;
+
+padding: 12px;
+
+border-radius: 10px;
+
+background: white;
+
+}
+
+.zone {
+
+border: 1px solid #ff5a43;
+
+margin: 6px 0;
+
+padding: 8px 12px;
+
+border-radius: 6px;
+
+text-align: left;
+
+}
+
+button {
+
+background: #ff5a43;
+
+color: white;
+
+padding: 10px 24px;
+
+border: none;
+
+border-radius: 20px;
+
+cursor: pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+    <h1>my zoo</h1>
+
+    <div id="zoo">
+        <div class="zone">zone 1 <span id="zone1"></span></div>
+        <div class="zone">zone 2 <span id="zone2"></span></div>
+        <div class="zone">zone 3 <span id="zone3"></span></div>
+        <div class="zone">zone 4 <span id="zone4"></span></div>
+        <div class="zone">zone 5 <span id="zone5"></span></div>
+        <div class="zone">zone 6 <span id="zone6"></span></div>
+        <div class="zone">total <span id="total"></span></div>
+    </div>
+
+    <br>
+    <button onclick="openzoo()">open the zoo</button>
+
+    <script>
+    function openzoo() {
+        document.getElementById("zone1").innerHTML="SNAKE";
+        document.getElementById("zone2").innerHTML="CAT";
+        document.getElementById("zone3").innerHTML="TIGER";
+        document.getElementById("zone4").innerHTML="fox";
+        document.getElementById("zone5").innerHTML="elephant";
+        document.getElementById("zone6").innerHTML="chameleon";
+        document.getElementById("total").innerHTML="3";
+        document.getElementById("zone1").style.backgroundColor="yellow";
+        document.getElementById("zone2").style.backgroundColor="blue";
+        document.getElementById("zone3").style.backgroundColor="GREEN";
+        document.getElementById("zone4").style.backgroundColor="purple";
+        document.getElementById("zone5").style.backgroundColor="skyblue";
+        document.getElementById("zone6").style.backgroundColor="lightgreen";
+        document.getElementById("total").style.backgroundColor="cyan";
+    }
+
+    </script>
+</body>
